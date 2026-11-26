@@ -1,0 +1,63 @@
+#body
+{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 14px;
+}
+.master
+{
+    font-family: 14px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 800px;
+    height: 1000px;
+    padding: 0px;
+    margin: auto;
+    border: 1px solid #101010;
+}
+
+.master .head
+{
+    width: 800px;
+    height: 100px;
+    padding: 0px;
+    margin: 0px;
+    border: 1px solid #101010;
+}
+
+.master .head p#titulo
+{
+    font-size: 45px;
+    margin: 20px;
+    text-align: right;
+}
+
+.master .canais
+{
+    width: 800px;
+    height: 50px;
+    padding: 0px;
+    border: 1px solid #101010;
+    background-color: #101010;
+}
+
+.master .canais ul
+{
+    list-style: none;
+}
+.master .canais ul li
+{
+   float: left;
+   margin-left: 50px;
+   margin-right: 50px;
+}
+
+.master .canais ul li a
+{
+    text-decoration: none;
+    color: aliceblue;
+}
+
+.master .canais ul li a:hover
+{
+   color: rgb(150, 19, 19);
+   text-decoration: underline;
+}
